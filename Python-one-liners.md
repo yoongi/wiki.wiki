@@ -47,6 +47,7 @@ res = [i for i in range(10) if i > 3]
 * Before
 ```
 target = {}
+...
 if "branch" not in target:
     target["branch"] = []
 target["branch"].append(something)
@@ -54,5 +55,6 @@ target["branch"].append(something)
 * After
 ```
 target = {}
+...
 target.setdefault("branch", []).append(something)
 ```
